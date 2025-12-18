@@ -1,0 +1,33 @@
+<resources>
+  <string name="app_name">Шашки</string>
+  <string name="menu_play">Грати</string>
+  <string name="menu_settings">Налаштування</string>
+  <string name="menu_back">Назад</string>
+
+  <string name="settings_title">Правила</string>
+  <string name="settings_language">Мова</string>
+  <string name="lang_system">Системна</string>
+  <string name="lang_ru">Російська</string>
+  <string name="lang_uk">Українська</string>
+  <string name="lang_en">Англійська</string>
+
+  <string name="toggle_mandatory">Обов’язкове взяття</string>
+  <string name="toggle_max">Максимальний бій</string>
+  <string name="toggle_turkish_strike">Турецький удар</string>
+  <string name="toggle_reduce">Зменшити ефекти</string>
+
+  <string name="variant_russian">Російські (8×8)</string>
+  <string name="variant_international">Міжнародні (10×10)</string>
+  <string name="variant_english">Англійські (8×8)</string>
+  <string name="variant_thai">Тайські (8×8, 8)</string>
+  <string name="variant_turkish">Турецькі (8×8)</string>
+
+  <string name="btn_undo">Відміна</string>
+  <string name="btn_reset">Заново</string>
+  <string name="btn_sound">Звук</string>
+
+  <string name="turn_white">Хід: білі</string>
+  <string name="turn_black">Хід: чорні</string>
+  <string name="win_white">Перемога: білі</string>
+  <string name="win_black">Перемога: чорні</string>
+</resources>
